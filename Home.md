@@ -13,7 +13,7 @@ List of commands with binary format
 
 Set or update new value with corresponding key.
 
-_SET\r\n<numberOfBytes>\r\n<key>\r\n<value>\r\n<TTL in duration format>\r\n<async>\r\n_
+`SET\r\n<numberOfBytes>\r\n<key>\r\n<value>\r\n<TTL in duration format>\r\n<async>\r\n`
 
 Example to set string value `uno` with key `one` forever (`ttl=0`). About value see below.
 
@@ -27,7 +27,7 @@ Update has effect only if previous value exist.
 
 Get value by key
 
-_GET\r\n<numberOfBytesOfKey>\r\n<key>\r\n_
+`GET\r\n<numberOfBytesOfKey>\r\n<key>\r\n`
 
 Example to get value by key=`one`
 
@@ -37,7 +37,7 @@ Example to get value by key=`one`
 
 Delete key-value by key
 
-_DEL\r\n<numberOfBytesOfKey>\r\n<key>\r\n<async>\r\n_
+`DEL\r\n<numberOfBytesOfKey>\r\n<key>\r\n<async>\r\n`
 
 Example to delete by key=`one`
 
@@ -47,7 +47,7 @@ Example to delete by key=`one`
 
 Returns array of keys matched regex pattern. O(n) operation can have performance issues.
 
-_KEYS\r\n<numberOdBytesOfPattern>\r\n<pattern><\r\n_
+`KEYS\r\n<numberOdBytesOfPattern>\r\n<pattern><\r\n`
 
 Example to get all keys
 
@@ -57,7 +57,7 @@ Example to get all keys
 
 Returns number of keys
 
-_COUNT\r\n_
+`COUNT\r\n`
 
 Example
 
@@ -67,7 +67,7 @@ Example
 
 If value is array `GGETI` will return element of array
 
-_GGETI\r\n<index>\r\n<numberOfBytesOfKey>\r\n<key>\r\n_
+`GGETI\r\n<index>\r\n<numberOfBytesOfKey>\r\n<key>\r\n`
 
 Example of getting second element in value that represents array. Assume that key=`one` has array as value
 
@@ -77,7 +77,7 @@ Example of getting second element in value that represents array. Assume that ke
 
 If value is map `GGETK` will return value key additional key
 
-_GGETK\r\n<numberOfBytesOfKeyInValue>\r\n<keyInValue>\r\n<numberOfBytesOfKey>\r\n<key>\r\n_
+`GGETK\r\n<numberOfBytesOfKeyInValue>\r\n<keyInValue>\r\n<numberOfBytesOfKey>\r\n<key>\r\n`
 
 Example. Assume that key=`one` has value {'uno':'I', 'один':'1'} then to get `I`
 
