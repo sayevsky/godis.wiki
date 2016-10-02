@@ -15,7 +15,7 @@ Set or update new value with corresponding key.
 
 `SET\r\n<numberOfBytes>\r\n<key>\r\n<value>\r\n<TTL in duration format>\r\n<async>\r\n`
 
-Example to set string value `uno` with key `one` forever (`ttl=0`). About value see below.
+Example to set string value `uno` with key `one` forever (`ttl=0`). More about [value](https://github.com/sayevsky/godis/wiki/Value)
 
 `SET\r\n3\r\none\r\n@3\r\nuno\r\n0\r\n0\r\n`
 
