@@ -5,7 +5,7 @@ Godis reuse ideas from redis protocol but it's not compatible. Godis protocol ca
 
 Some commands support `async` that is server will *not* send acknowledgement back to the client if `async=1`.
 
-TTL is in golang Duration format. Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h" according time package <https://golang.org/pkg/time/>.
+TTL is in golang Duration format. Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h" according time package <https://golang.org/pkg/time/>. `2m` means key will b stored 2 minutes.
 
 List of commands with binary format
 
